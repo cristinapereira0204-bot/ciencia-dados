@@ -1,0 +1,6 @@
+Plaintext
+__pycache__/
+.ipynb_checkpoints/
+*.csv
+*.xlsx
+.vscode/git add
